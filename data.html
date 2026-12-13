@@ -362,7 +362,7 @@
       padding: 16px;
     }
 
-    .prohibition-box h4 {
+    .prohibition-box h3 {
       color: #991B1B;
       font-weight: 800;
       font-size: 0.92rem;
@@ -451,6 +451,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="assets/css/legal.css" />
 </head>
 <body>
 
@@ -462,7 +463,7 @@
         <span>WrindhaOS</span>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="contact.html">Contact</a>
@@ -481,7 +482,7 @@
           <div class="toc-title">
             <span>📑</span> Register Sections
           </div>
-          <nav class="toc-list">
+          <nav class="toc-list" aria-label="On this page">
             <a href="#sec-1">1. Register Purpose</a>
             <a href="#sec-2">2. Processors &amp; Services</a>
             <a href="#sec-3">3. Categories We Do Not Share With</a>
@@ -521,7 +522,7 @@
             <h2>2. Third-Party Processors &amp; Services</h2>
             <p>The table below details all active processors, their specific roles, types of data processed, operational purposes, and hosting locations:</p>
 
-            <div class="table-container">
+            <div class="table-container" tabindex="0" role="region" aria-label="Third-party processors and services">
               <table class="processors-table">
                 <thead>
                   <tr>
@@ -538,7 +539,7 @@
                       <span class="service-tag">Supabase</span>
                     </td>
                     <td>Backend-as-a-service processor (database, auth, storage)</td>
-                    <td>All account and productivity data: profile, journal (encrypted), habits, goals, subjects, tasks, calendar, expenses, consent records, support tickets</td>
+                    <td>All account and productivity data: profile, journal, habits, goals, subjects, tasks, calendar, expenses, consent records, support communications</td>
                     <td>Core application backend, authentication, and data storage/sync</td>
                     <td>Hosted on Supabase's managed cloud infrastructure</td>
                   </tr>
@@ -548,7 +549,7 @@
                     </td>
                     <td>Payment processor for subscriptions</td>
                     <td>Purchase token, order ID, subscription plan/status, price, currency. Card/bank details are held by Google, not received by us.</td>
-                    <td>Processing Premium subscription payments and renewals</td>
+                    <td>Processing Pro subscription payments and renewals</td>
                     <td>Google infrastructure (per Google's own policies)</td>
                   </tr>
                   <tr>
@@ -593,17 +594,17 @@
 
             <div class="prohibition-grid">
               <div class="prohibition-box">
-                <h4>🚫 No Ad Networks</h4>
+                <h3>🚫 No Ad Networks</h3>
                 <p>No advertising networks or ad-tech SDKs are integrated into WrindhaOS.</p>
               </div>
 
               <div class="prohibition-box">
-                <h4>🚫 No Data Brokers</h4>
+                <h3>🚫 No Data Brokers</h3>
                 <p>We never sell, rent, or trade your personal data to brokers or resellers.</p>
               </div>
 
               <div class="prohibition-box">
-                <h4>🚫 No Public AI Training</h4>
+                <h3>🚫 No Public AI Training</h3>
                 <p>Your private journal entries, habits, and goals are never shared to train third-party AI models.</p>
               </div>
             </div>
@@ -618,7 +619,7 @@
             <ul>
               <li>Account and subscription metadata</li>
               <li>Aggregate performance and system analytics</li>
-              <li>Support-ticket handling and user inquiries</li>
+              <li>Support correspondence and user inquiries</li>
               <li>Account-status management (such as handling requested deletions)</li>
             </ul>
             <div class="highlight-card">
@@ -630,7 +631,7 @@
           <section class="doc-section" id="sec-5">
             <h2>5. Data-Processing Agreements</h2>
             <p>
-              We rely on Supabase's and Google's respective standard Data Processing Addendums (DPAs) and cloud service terms as part of utilizing their enterprise infrastructures, ensuring adherence to rigorous international data safety benchmarks and encryption in transit and at rest.
+              We rely on Supabase's and Google's respective standard Data Processing Addendums (DPAs) and cloud service terms as part of using their managed infrastructure. Data transmitted between the app and our backend uses HTTPS.
             </p>
           </section>
 

@@ -258,7 +258,7 @@
       border: 1px solid #0369A1;
     }
 
-    .promise-banner h3 {
+    .promise-banner h2 {
       font-size: 1.15rem;
       font-weight: 800;
       color: #38BDF8;
@@ -446,6 +446,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="assets/css/legal.css" />
 </head>
 <body>
 
@@ -457,7 +458,7 @@
         <span>WrindhaOS</span>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="contact.html">Contact</a>
@@ -476,7 +477,7 @@
           <div class="toc-title">
             <span>📑</span> Policy Sections
           </div>
-          <nav class="toc-list">
+          <nav class="toc-list" aria-label="On this page">
             <a href="#sec-1">1. Introduction</a>
             <a href="#sec-2">2. Information We Collect</a>
             <a href="#sec-3">3. How We Use Information</a>
@@ -508,7 +509,7 @@
 
           <!-- CORE PROMISE -->
           <div class="promise-banner">
-            <h3>🔒 Our Fundamental Commitment</h3>
+            <h2>🔒 Our Fundamental Commitment</h2>
             <p>
               We do not sell your personal data. We do not use your private journal entries, habits, or productivity data to train third-party advertising models, and we never receive or store your payment card, UPI, or banking credentials.
             </p>
@@ -532,10 +533,10 @@
             <h3>2.1 Information you provide</h3>
             <ul>
               <li><strong>Account information:</strong> Full name, email address, and/or phone number (used for OTP-based sign-in), and optionally a profile image.</li>
-              <li><strong>Journal entries:</strong> Title, content, mood rating, and entry date, if you use the Journal feature. Journal content is stored encrypted (see Section 6).</li>
+              <li><strong>Journal entries:</strong> Title, content, mood rating, and entry date, if you use the Journal feature. Journal content is stored with your account so it is available when you sign in.</li>
               <li><strong>Productivity data you create:</strong> Habits, to-dos, Eisenhower/priority-matrix tasks, goals and milestones, subjects/units/topics, study sessions, timetable slots, and calendar events.</li>
               <li><strong>Personal finance data you choose to enter:</strong> Expense records, categories, and monthly budget amounts. This is self-reported budgeting data — WrindhaOS does not process real payment transactions on your behalf.</li>
-              <li><strong>Support communications:</strong> Content of support tickets you raise and any correspondence with our team.</li>
+              <li><strong>Support communications:</strong> Content of support emails and any correspondence with our team.</li>
               <li><strong>Consent records:</strong> Your acceptance of this Privacy Policy, the Terms &amp; Conditions, the Cookie Policy, and any marketing opt-in, each logged with a policy version, timestamp, IP address, and device/browser user agent.</li>
             </ul>
 
@@ -574,7 +575,7 @@
               The table below maps each category of data we process to the lawful basis on which we process it:
             </p>
 
-            <div class="table-container">
+            <div class="table-container" tabindex="0" role="region" aria-label="Lawful basis for data processing">
               <table class="policy-table">
                 <thead>
                   <tr>
@@ -592,7 +593,7 @@
                   <tr>
                     <td><strong>Journal entries &amp; mood ratings</strong></td>
                     <td>Consent, given when using Journal</td>
-                    <td>Encrypted; you may delete individual entries without deleting your account</td>
+                    <td>Stored with your account; you may delete individual entries without deleting your account</td>
                   </tr>
                   <tr>
                     <td><strong>Productivity data</strong> (habits, tasks, goals, subjects, calendar, study sessions)</td>
@@ -620,7 +621,7 @@
                     <td>De-identified for reporting purposes</td>
                   </tr>
                   <tr>
-                    <td><strong>Support ticket content</strong></td>
+                    <td><strong>Support correspondence</strong></td>
                     <td>Consent / Legitimate interest</td>
                     <td>Retained per our Data Retention &amp; Deletion Policy</td>
                   </tr>
@@ -636,7 +637,7 @@
               WrindhaOS's database enforces <strong>owner-only Row-Level Security (RLS)</strong> on your personal productivity tables — including your journal, habits, goals, subjects, to-dos, calendar, and study sessions. This means these records are readable only by your authenticated account; our internal administrative roles do not have a standing policy granting them read access to this content.
             </p>
             <p>
-              Our administrative ("backoffice") accounts are limited by role to a defined set of permissions, such as reading account and subscription metadata, reading aggregate analytics, managing support tickets, and managing account status (e.g., suspending an account for a policy violation). These roles do not include a general right to read your journal entries or other private content.
+              Our administrative ("backoffice") accounts are limited by role to a defined set of permissions, such as reading account and subscription metadata, reading aggregate analytics, managing support communications, and managing account status (e.g., suspending an account for a policy violation). These roles do not include a general right to read your journal entries or other private content.
             </p>
             <p>We may share limited data with:</p>
             <ul>
@@ -651,7 +652,7 @@
           <section class="doc-section" id="sec-6">
             <h2>6. How We Protect Your Data</h2>
             <ul>
-              <li><strong>AES-256 Journal Encryption:</strong> Journal content is encrypted using AES-256 symmetric encryption before storage, with decryption available only through authenticated, server-side functions.</li>
+              <li><strong>Access Controls:</strong> Your journal and productivity data are tied to your authenticated account and protected by database access policies.</li>
               <li><strong>Row-Level Security:</strong> All personal productivity tables are protected by owner-only Row-Level Security policies at the database layer, in addition to standard authentication tokens.</li>
               <li><strong>Encryption in Transit:</strong> All data transmitted between your device and our servers is encrypted via TLS/HTTPS.</li>
               <li><strong>Internal Audit Trail:</strong> Administrative actions (e.g., account status changes) are logged in an internal audit trail.</li>
@@ -696,7 +697,7 @@
             </p>
 
             <h3>9.1 How Quickly We Respond</h3>
-            <div class="table-container">
+            <div class="table-container" tabindex="0" role="region" aria-label="Response times for data requests">
               <table class="policy-table">
                 <thead>
                   <tr>
