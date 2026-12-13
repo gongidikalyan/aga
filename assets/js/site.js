@@ -118,4 +118,21 @@
   document.querySelectorAll("[data-year]").forEach(function (node) {
     node.textContent = new Date().getFullYear();
   });
+
+  /* Privacy-safe download intent ------------------------------------------ */
+  /* Emits a DOM event only. No cookies, identifiers or network requests. A
+     future analytics snippet can listen for "wrindha:download" once a
+     measurement ID and consent approach are agreed. */
+  document.querySelectorAll('a[data-event="download_click"]').forEach(function (link) {
+    link.addEventListener("click", function () {
+      window.dispatchEvent(
+        new CustomEvent("wrindha:download", {
+          detail: {
+            location: link.getAttribute("data-event-location") || "",
+            href: link.href
+          }
+        })
+      );
+    });
+  });
 })();
