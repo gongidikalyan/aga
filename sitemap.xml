@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wrindhaos.in/</loc><priority>1.0</priority></url>
-  <url><loc>https://wrindhaos.in/about.html</loc><priority>0.8</priority></url>
-  <url><loc>https://wrindhaos.in/contact.html</loc><priority>0.7</priority></url>
-  <url><loc>https://wrindhaos.in/subscription.html</loc><priority>0.6</priority></url>
-  <url><loc>https://wrindhaos.in/privacy.html</loc><priority>0.5</priority></url>
-  <url><loc>https://wrindhaos.in/terms.html</loc><priority>0.5</priority></url>
-  <url><loc>https://wrindhaos.in/refund.html</loc><priority>0.5</priority></url>
-  <url><loc>https://wrindhaos.in/cookie.html</loc><priority>0.4</priority></url>
-  <url><loc>https://wrindhaos.in/disclaimer.html</loc><priority>0.4</priority></url>
-  <url><loc>https://wrindhaos.in/data.html</loc><priority>0.4</priority></url>
-  <url><loc>https://wrindhaos.in/account.html</loc><priority>0.4</priority></url>
+  <url><loc>https://wrindhaos.in/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+  <url><loc>https://wrindhaos.in/about.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wrindhaos.in/contact.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wrindhaos.in/subscription.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wrindhaos.in/privacy.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://wrindhaos.in/terms.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://wrindhaos.in/refund.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://wrindhaos.in/cookie.html</loc><lastmod>2026-12-14</lastmod><priority>0.4</priority></url>
+  <url><loc>https://wrindhaos.in/disclaimer.html</loc><lastmod>2026-12-14</lastmod><priority>0.4</priority></url>
+  <url><loc>https://wrindhaos.in/data.html</loc><lastmod>2026-12-14</lastmod><priority>0.4</priority></url>
+  <url><loc>https://wrindhaos.in/account.html</loc><lastmod>2026-12-14</lastmod><priority>0.4</priority></url>
 </urlset>
