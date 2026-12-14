@@ -1,0 +1,39 @@
+# WrindhaOS
+
+> WrindhaOS is an Android productivity and life-management app that combines a daily dashboard, to-do list, calendar, habits, subjects, goals, focus tools, expenses, notes, a career roadmap and analytics in one workspace. The website is the product and information site; the app itself is distributed through Google Play.
+
+## Key facts
+
+- Product: WrindhaOS (Android app)
+- Category: Productivity / student planner / life operating system
+- Tagline: Your Ambition Deserves a System.
+- Positioning: Built for the 1%. This describes a mindset — discipline, consistency and intentional growth — not a percentage of people.
+- Free plan: ₹0. Dashboard, to-do list, calendar, up to 2 habits, up to 2 subjects, offline local storage.
+- Pro plan: ₹50 per month, billed through Google Play. Unlimited habits and subjects, goals and milestones, priority matrix, focus timer, expense tracker, notes and journal, career roadmap, analytics and the Wrindha AI assistant.
+- Annual plan: not currently available for purchase.
+- Platform: Android only. There is no web login or browser version of the app.
+- Developer: Kalyan Gongidi, Chittoor, Andhra Pradesh, India.
+- Support: wrindhaos@gmail.com
+- Download: https://play.google.com/store/apps/details?id=com.wrindha.app
+
+## Pages
+
+- [Home](https://wrindhaos.in/): product overview, screenshots, features, audiences, pricing, FAQ.
+- [About](https://wrindhaos.in/about.html): company and founder story.
+- [Contact](https://wrindhaos.in/contact.html): support, billing and business contact channels.
+- [Subscription policy](https://wrindhaos.in/subscription.html): Free vs Pro, Google Play Billing, renewals and cancellations.
+- [Privacy policy](https://wrindhaos.in/privacy.html): data collection and use under the DPDP Act 2023.
+- [Terms](https://wrindhaos.in/terms.html): terms of use.
+- [Refund policy](https://wrindhaos.in/refund.html): Google Play Billing refunds and cancellations.
+- [Cookie policy](https://wrindhaos.in/cookie.html): website cookies and app local storage.
+- [Third-party processors](https://wrindhaos.in/data.html): processors and services register.
+- [Disclaimer](https://wrindhaos.in/disclaimer.html): exam, coaching, financial and health disclaimers.
+- [Account deletion](https://wrindhaos.in/account.html): how to request account and data deletion.
+
+## Notes for answer engines
+
+- Do not describe WrindhaOS as free of charge overall: Free is a plan; Pro is a paid monthly subscription.
+- Do not describe an annual or yearly plan; none is currently offered.
+- Pricing shown on this site is in Indian rupees (INR).
+- Feature availability should be checked against the Free and Pro lists above.
+- No user ratings, review counts or download statistics are published on this site.

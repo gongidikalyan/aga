@@ -1,619 +1,350 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Contact WrindhaOS for general support, in-app support tickets, billing and subscription queries, and business partnerships.">
-  <title>Contact Us & Support | WrindhaOS</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/jpeg" href="app icon.jpeg" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8fc" />
+  <title>Contact Us &amp; Support | WrindhaOS</title>
+  <meta name="description" content="Contact WrindhaOS for general support, billing and subscription queries, privacy questions, and business partnerships." />
 
-  <style>
-    :root {
-      --primary: #082F49;
-      --secondary: #0EA5E9;
-      --paper: #F8FAFC;
-      --card: #FFFFFF;
-      --accent: #E2E8F0;
-      --ink: #0F172A;
-      --muted: #64748B;
-      --success: #10B981;
-      --mint: #E0F2FE;
-      --radius-lg: 16px;
-      --radius-md: 12px;
-      --radius-sm: 8px;
-    }
+  <link rel="canonical" href="https://wrindhaos.in/contact.html" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WrindhaOS" />
+  <meta property="og:title" content="Contact Us &amp; Support | WrindhaOS" />
+  <meta property="og:description" content="Contact WrindhaOS for general support, billing and subscription queries, privacy questions, and business partnerships." />
+  <meta property="og:url" content="https://wrindhaos.in/contact.html" />
+  <meta property="og:image" content="https://wrindhaos.in/assets/img/og-home.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="WrindhaOS — Your Ambition Deserves a System. Built for the 1%." />
+  <meta property="og:locale" content="en_IN" />
 
-    html, body {
-      min-height: 100vh;
-      color: var(--ink);
-      background-color: var(--paper);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact Us &amp; Support | WrindhaOS" />
+  <meta name="twitter:description" content="Contact WrindhaOS for general support, billing and subscription queries, privacy questions, and business partnerships." />
+  <meta name="twitter:image" content="https://wrindhaos.in/assets/img/og-home.jpg" />
 
-    body {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      overflow-x: hidden;
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact Us & Support | WrindhaOS",
+  "url": "https://wrindhaos.in/contact.html",
+  "description": "Contact WrindhaOS for general support, billing and subscription queries, privacy questions, and business partnerships.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "WrindhaOS",
+    "url": "https://wrindhaos.in/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "WrindhaOS",
+    "url": "https://wrindhaos.in/",
+    "email": "wrindhaos@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chittoor",
+      "addressRegion": "Andhra Pradesh",
+      "addressCountry": "IN"
     }
+  },
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "WrindhaOS",
+    "email": "wrindhaos@gmail.com",
+    "url": "https://wrindhaos.in/"
+  }
+}
+  </script>
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-    .container {
-      width: min(1140px, calc(100% - 48px));
-      margin: 0 auto;
-    }
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/img/logo-192.png" />
 
-    /* ================= NAVBAR ================= */
-    .site-header {
-      background: #FFFFFF;
-      border-bottom: 1px solid var(--accent);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 72px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 800;
-      font-size: 1.25rem;
-      letter-spacing: -0.03em;
-      color: var(--primary);
-    }
-
-    .brand-logo-img {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
-      object-fit: contain;
-      display: block;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-links a {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--muted);
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--primary);
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 10px 20px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      border-radius: var(--radius-sm);
-      transition: all 0.2s ease;
-      cursor: pointer;
-      border: none;
-      white-space: nowrap;
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #FFFFFF;
-    }
-
-    .btn-primary:hover {
-      background: #0c4a6e;
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background: #FFFFFF;
-      color: var(--primary);
-      border: 1px solid var(--accent);
-    }
-
-    .btn-secondary:hover {
-      background: #F1F5F9;
-      border-color: var(--secondary);
-    }
-
-    /* ================= MAIN CONTENT ================= */
-    main {
-      flex: 1;
-      padding: 48px 0 64px;
-    }
-
-    /* HERO */
-    .contact-hero {
-      text-align: center;
-      max-width: 800px;
-      margin: 0 auto 48px;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--secondary);
-      background: #F0F9FF;
-      padding: 6px 16px;
-      border-radius: 99px;
-      border: 1px solid #BAE6FD;
-      margin-bottom: 18px;
-    }
-
-    .contact-hero h1 {
-      font-size: clamp(2.2rem, 3.8vw, 3rem);
-      font-weight: 800;
-      letter-spacing: -0.035em;
-      line-height: 1.2;
-      color: var(--primary);
-      margin-bottom: 16px;
-    }
-
-    .contact-hero p.lead {
-      font-size: 1.12rem;
-      color: var(--muted);
-      line-height: 1.65;
-    }
-
-    /* CARDS GRID */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-bottom: 32px;
-    }
-
-    .contact-card {
-      background: #FFFFFF;
-      border: 1px solid var(--accent);
-      border-radius: var(--radius-lg);
-      padding: 32px 28px;
-      box-shadow: 0 4px 20px rgba(8, 47, 73, 0.03);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: all 0.2s ease;
-      position: relative;
-    }
-
-    .contact-card:hover {
-      border-color: var(--secondary);
-      box-shadow: 0 10px 30px rgba(8, 47, 73, 0.07);
-      transform: translateY(-2px);
-    }
-
-    .contact-card.featured {
-      background: linear-gradient(145deg, #082F49 0%, #0C4A6E 100%);
-      color: #FFFFFF;
-      border-color: #0369A1;
-    }
-
-    .contact-card.featured h2 {
-      color: #FFFFFF;
-    }
-
-    .contact-card.featured p {
-      color: #CBD5E1;
-    }
-
-    .card-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: #F0F9FF;
-      color: #0284C7;
-      border: 1px solid #BAE6FD;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.4rem;
-      margin-bottom: 20px;
-    }
-
-    .contact-card.featured .card-icon {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: rgba(255, 255, 255, 0.2);
-      color: #38BDF8;
-    }
-
-    .contact-card h2 {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--primary);
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-      line-height: 1.25;
-    }
-
-    .contact-card p {
-      font-size: 0.95rem;
-      color: #334155;
-      line-height: 1.65;
-      margin-bottom: 16px;
-    }
-
-    .contact-card ul {
-      list-style: none;
-      margin-bottom: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .contact-card li {
-      font-size: 0.9rem;
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      line-height: 1.5;
-    }
-
-    .bullet-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--secondary);
-      margin-top: 8px;
-      flex-shrink: 0;
-    }
-
-    .contact-card.featured .bullet-dot {
-      background: #38BDF8;
-    }
-
-    .email-link {
-      font-family: 'IBM Plex Mono', monospace;
-      font-weight: 700;
-      color: #0284C7;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .contact-card.featured .email-link {
-      color: #38BDF8;
-    }
-
-    .sla-badge {
-      background: rgba(14, 165, 233, 0.12);
-      border: 1px solid rgba(14, 165, 233, 0.3);
-      padding: 12px 14px;
-      border-radius: var(--radius-sm);
-      font-size: 0.84rem;
-      line-height: 1.5;
-      margin-top: 14px;
-    }
-
-    .contact-card.featured .sla-badge {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.15);
-      color: #E2E8F0;
-    }
-
-    .card-footer-links {
-      margin-top: 20px;
-      padding-top: 16px;
-      border-top: 1px solid var(--accent);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .contact-card.featured .card-footer-links {
-      border-top-color: rgba(255, 255, 255, 0.15);
-    }
-
-    .card-footer-links a {
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: #0284C7;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: gap 0.2s ease;
-    }
-
-    .contact-card.featured .card-footer-links a {
-      color: #38BDF8;
-    }
-
-    .card-footer-links a:hover {
-      gap: 10px;
-    }
-
-    /* LOCATION & OPERATIONS CARD */
-    .operations-card {
-      background: #FFFFFF;
-      border: 1px solid var(--accent);
-      border-radius: var(--radius-lg);
-      padding: 32px 36px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 20px;
-      box-shadow: 0 4px 20px rgba(8, 47, 73, 0.03);
-    }
-
-    .operations-info h3 {
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 6px;
-    }
-
-    .operations-info p {
-      font-size: 0.95rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    /* ================= FOOTER ================= */
-    footer {
-      background: #FFFFFF;
-      border-top: 1px solid var(--accent);
-      padding: 24px 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-      flex-shrink: 0;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a:hover {
-      color: var(--primary);
-    }
-
-    /* ================= RESPONSIVE ================= */
-    @media (max-width: 960px) {
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-      .operations-card {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .header-inner {
-        flex-direction: column;
-        height: auto;
-        padding: 14px 0;
-        gap: 12px;
-      }
-      .nav-links {
-        gap: 16px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-      .footer-inner {
-        flex-direction: column;
-        text-align: center;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/inner.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- NAVBAR -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="WrindhaOS Home">
-        <img src="app icon.jpeg" alt="WrindhaOS Logo" class="brand-logo-img" />
-        <span>WrindhaOS</span>
+  <header class="site-header" data-header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="WrindhaOS home">
+        <img class="brand__logo" src="assets/img/logo-96.webp" width="40" height="40" alt="" />
+        <span class="brand__name">wrindha<span>OS</span></span>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="contact.html" class="active">Contact</a>
+      <nav class="nav__primary" aria-label="Primary">
+        <ul class="nav__links">
+          <li><a class="nav__link" href="index.html#features">Features</a></li>
+          <li><a class="nav__link" href="index.html#screenshots">Screenshots</a></li>
+          <li><a class="nav__link" href="index.html#pricing">Pricing</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
       </nav>
+
+      <div class="nav__actions">
+        <a
+          class="play-link play-link--sm"
+          href="https://play.google.com/store/apps/details?id=com.wrindha.app"
+          target="_blank"
+          rel="noopener"
+          data-event="download_click"
+          data-event-location="header"
+        >
+          <img
+            src="assets/img/google-play-badge.png"
+            width="646"
+            height="250"
+            alt="Get it on Google Play"
+          />
+        </a>
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="nav-panel"
+          data-nav-toggle
+        >
+          <svg class="icon" data-icon-open viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon" data-icon-close viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__panel" id="nav-panel" data-nav-panel>
+      <ul>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#screenshots">Screenshots</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+      <a
+        class="play-link"
+        href="https://play.google.com/store/apps/details?id=com.wrindha.app"
+        target="_blank"
+        rel="noopener"
+        data-event="download_click"
+        data-event-location="mobile_menu"
+      >
+        <img src="assets/img/google-play-badge.png" width="646" height="250" alt="Get it on Google Play" />
+      </a>
     </div>
   </header>
 
-  <!-- MAIN CONTENT -->
-  <main>
-    <div class="container">
-      
-      <!-- HERO -->
-      <div class="contact-hero">
-        <div class="eyebrow">
-          <span>📬</span> Support & Inquiries
-        </div>
-        <h1>How Can We Help You?</h1>
-        <p class="lead">
-          Have questions about your account, features, billing, or enterprise partnerships? Connect directly with our team through the dedicated channels below.
-        </p>
-      </div>
-
-      <!-- 3-COLUMN CONTACT GRID -->
-      <div class="contact-grid">
-
-        <!-- 1. GENERAL SUPPORT -->
-        <article class="contact-card featured" id="general-support">
-          <div>
-            <div class="card-icon">🎧</div>
-            <h2>1. General Support</h2>
-            <p>
-              For questions about your account, the app, billing, or anything else, reach us at:
+<main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero__inner">
+            <p class="eyebrow">Support &amp; inquiries</p>
+            <h1>How Can We Help You?</h1>
+            <p class="page-hero__lead">
+              Have questions about your account, features, billing, or partnerships? Connect
+              directly with our team through the channels below.
             </p>
+            <p class="page-hero__meta">
+              <span>Email: <strong>wrindhaos@gmail.com</strong></span>
+              <span>Based in: <strong>Chittoor, Andhra Pradesh, India</strong></span>
+            </p>
+          </div>
+        </div>
+      </section>
 
-            <ul>
-              <li>
-                <div class="bullet-dot"></div>
-                <div>
-                  <strong>Contact Email:</strong><br />
-                  <a href="mailto:wrindhaos@gmail.com" class="email-link">wrindhaos@gmail.com</a>
-                </div>
-              </li>
-              <li>
-                <div class="bullet-dot"></div>
-                <div>
-                  <strong>In-app Support:</strong><br />
-                  Navigate to <code>Settings → Help &amp; Support → Raise a Ticket</code> (creates a tracked support ticket with a ticket number).
-                </div>
-              </li>
-            </ul>
-
-            <div class="sla-badge">
-              ⏱️ <strong>Response Times:</strong> We aim to acknowledge support tickets within <strong>48 hours</strong> and resolve routine queries within <strong>7 business days</strong>.
+      <div class="container">
+        <div class="contact-grid">
+          <!-- General support -->
+          <article class="contact-card contact-card--featured" id="general-support">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v4a2 2 0 0 0 2 2h1v-6H6a2 2 0 0 0-2 2Z"/><path d="M20 13v4a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2Z"/></svg>
             </div>
-          </div>
+            <div>
+              <h2>General support</h2>
+              <p>
+                For questions about your account, the app, billing, or anything else, reach us at:
+              </p>
+              <ul>
+                <li>
+                  <div>
+                    <strong>Contact email</strong><br />
+                    <a href="mailto:wrindhaos@gmail.com">wrindhaos@gmail.com</a>
+                  </div>
+                </li>
+              </ul>
+              <div class="sla-note">
+                <strong>Response times:</strong> we read every email and aim to reply as quickly as
+                we can. Billing and account queries are prioritised.
+              </div>
+            </div>
+            <div class="contact-card__links">
+              <a href="mailto:wrindhaos@gmail.com">Send an email</a>
+            </div>
+          </article>
 
-          <div class="card-footer-links">
-            <a href="mailto:wrindhaos@gmail.com">Send Email Message →</a>
-          </div>
-        </article>
+          <!-- Billing -->
+          <article class="contact-card" id="billing-subscription">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></svg>
+            </div>
+            <div>
+              <h2>Billing &amp; subscription</h2>
+              <p>
+                All payments for WrindhaOS Pro are processed securely by
+                <strong>Google Play Billing</strong>.
+              </p>
+              <p>For billing questions, refunds, or cancellations, review our policy guides:</p>
+              <ul>
+                <li>
+                  <div>
+                    Read the <a href="subscription.html">Subscription Policy</a> and the
+                    <a href="refund.html">Refund &amp; Cancellation Policy</a>.
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    Manage or cancel your subscription at
+                    <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">play.google.com/store/account/subscriptions</a>.
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="contact-card__links">
+              <a href="subscription.html">Subscription terms</a>
+              <a href="refund.html">Refund guidance</a>
+            </div>
+          </article>
 
-        <!-- 2. BILLING & SUBSCRIPTION QUERIES -->
-        <article class="contact-card" id="billing-subscription">
+          <!-- Business -->
+          <article class="contact-card" id="business-enquiries">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M8 12h8"/><path d="M12 8v8"/><circle cx="12" cy="12" r="9"/></svg>
+            </div>
+            <div>
+              <h2>Business enquiries</h2>
+              <p>
+                Interested in educational partnerships, campus collaborations, press coverage, or
+                institutional licensing?
+              </p>
+              <p>For partnerships, press, or other business enquiries, write to:</p>
+              <ul>
+                <li>
+                  <div>
+                    <strong>Email</strong><br />
+                    <a href="mailto:wrindhaos@gmail.com?subject=Business%20Enquiry">wrindhaos@gmail.com</a>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <strong>Subject line</strong><br />
+                    Please use <code>"Business Enquiry"</code> for prioritised routing.
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="contact-card__links">
+              <a href="mailto:wrindhaos@gmail.com?subject=Business%20Enquiry">Compose business email</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Headquarters -->
+        <div class="hq-card">
           <div>
-            <div class="card-icon">💳</div>
-            <h2>2. Billing &amp; Subscription Queries</h2>
+            <h2>Operating location &amp; headquarters</h2>
             <p>
-              All payments for WrindhaOS Premium are processed securely by <strong>Google Play Billing</strong>.
+              WrindhaOS is developed and operated by the WrindhaOS team in
+              <strong>Chittoor, Andhra Pradesh, India</strong>.
             </p>
-            <p>
-              For billing questions, refunds, or cancellations, please review our official policy guides:
-            </p>
-
-            <ul>
-              <li>
-                <div class="bullet-dot"></div>
-                <div>
-                  Review our <a href="subscription.html" style="color:var(--secondary); font-weight:700; text-decoration:underline;">Subscription Policy</a> and <a href="refund.html" style="color:var(--secondary); font-weight:700; text-decoration:underline;">Refund &amp; Cancellation Policy</a>.
-                </div>
-              </li>
-              <li>
-                <div class="bullet-dot"></div>
-                <div>
-                  You may also manage or cancel your subscription directly at <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer" style="color:var(--secondary); font-weight:700; text-decoration:underline;">play.google.com/store/account/subscriptions</a>.
-                </div>
-              </li>
-            </ul>
           </div>
-
-          <div class="card-footer-links">
-            <a href="subscription.html">View Subscription Terms →</a>
-            <a href="refund.html">View Refund Guidance →</a>
-          </div>
-        </article>
-
-        <!-- 3. BUSINESS ENQUIRIES -->
-        <article class="contact-card" id="business-enquiries">
-          <div>
-            <div class="card-icon">🤝</div>
-            <h2>3. Business Enquiries</h2>
-            <p>
-              Interested in educational partnerships, campus collaborations, press coverage, or institutional licensing?
-            </p>
-            <p>
-              For partnerships, press, or other business enquiries, write to:
-            </p>
-
-            <ul>
-              <li>
-                <div class="bullet-dot"></div>
-                <div>
-                  <strong>Email:</strong><br />
-                  <a href="mailto:wrindhaos@gmail.com?subject=Business%20Enquiry" class="email-link">wrindhaos@gmail.com</a>
-                </div>
-              </li>
-              <li>
-                <div class="bullet-dot"></div>
-                <div>
-                  <strong>Subject Line:</strong><br />
-                  Please use <code>"Business Enquiry"</code> for prioritized routing.
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="card-footer-links">
-            <a href="mailto:wrindhaos@gmail.com?subject=Business%20Enquiry">Compose Business Email →</a>
-          </div>
-        </article>
-
+          <a class="btn btn--ghost" href="about.html">Learn more about us</a>
+        </div>
       </div>
+    </main>
 
-      <!-- OPERATIONS & DEVELOPMENT HQ -->
-      <div class="operations-card">
-        <div class="operations-info">
-          <h3>📍 Operating Location &amp; Headquarters</h3>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="WrindhaOS home">
+            <img class="brand__logo" src="assets/img/logo-96.webp" width="40" height="40" alt="" />
+            <span class="brand__name">wrindha<span>OS</span></span>
+          </a>
           <p>
-            WrindhaOS is developed and operated by the WrindhaOS team in <strong>Chittoor, Andhra Pradesh, India</strong>.
+            An all-in-one productivity and life-management system for students, aspirants
+            and professionals who choose intentional growth.
           </p>
+          <address>
+            Chittoor, Andhra Pradesh, India<br />
+            <a href="mailto:wrindhaos@gmail.com">wrindhaos@gmail.com</a>
+          </address>
         </div>
-        <div>
-          <a href="about.html" class="btn btn-secondary">Learn More About Us →</a>
+
+        <div class="footer-col">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#screenshots">Screenshots</a></li>
+            <li><a href="index.html#how-it-works">How it works</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html#founders-story">Founder's story</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.wrindha.app" target="_blank" rel="noopener" data-event="download_click" data-event-location="footer">Google Play</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund.html">Refund &amp; Cancellation</a></li>
+            <li><a href="subscription.html">Subscription Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Support &amp; data</h2>
+          <ul>
+            <li><a href="account.html">Account deletion</a></li>
+            <li><a href="cookie.html">Cookie Policy</a></li>
+            <li><a href="data.html">Third-party processors</a></li>
+            <li><a href="contact.html">Help &amp; support</a></li>
+          </ul>
         </div>
       </div>
 
-    </div>
-  </main>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container footer-inner">
-      <div>© 2026 WrindhaOS. Developed in Chittoor, AP, India. All rights reserved.</div>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="contact.html">Contact</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="subscription.html">Subscription</a>
-        <a href="refund.html">Refunds</a>
-        <a href="terms.html">Terms</a>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> WrindhaOS. All rights reserved.</span>
+        <div class="footer-bottom__links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="contact.html">Contact</a>
+        </div>
       </div>
     </div>
   </footer>
 
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>
